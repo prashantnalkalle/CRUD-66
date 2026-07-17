@@ -34,7 +34,7 @@ function getconfirmation(msg){
 }
 
 function setIcon(status){
-    return status? `<i class="fa-solid fa-circle-check fa-2x text-success"></i>`: `<i class="fa-solid fa-circle-xmark fa-2x text-danger"></i>`;
+    return status.toString() == 'true'? `<i class="fa-solid fa-circle-check fa-2x text-success"></i>`: `<i class="fa-solid fa-circle-xmark fa-2x text-danger"></i>`;
 }
 
 
